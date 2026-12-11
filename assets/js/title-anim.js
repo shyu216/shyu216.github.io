@@ -3,7 +3,7 @@
   if (window.location.pathname !== "/") return;
 
   const titleEl = document.querySelector(".page__title");
-  const docBaseTitle = "Hong's Home";
+  const docBaseTitle = "Yu's Home";
 
   const frames = [
     "(  )",

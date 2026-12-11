@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt", "contrast" and "xuan"
-title                    : "Hong's Home"
+title                    : "Yu's Home"
 title_separator          : "|"
 name                     : &name "Sihong"
 description              : &description "Personal website of Sihong Yu, a computer vision researcher and engineer, sharing work on mixed-reality image-based biosensing, computer graphics, human-computer interaction, projects, and publications. | 余思宏个人主页：专注计算机视觉与工程实践，分享混合现实图像生物传感、计算机图形学、人机交互相关的研究、项目与论文。"
